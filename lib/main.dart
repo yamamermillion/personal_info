@@ -21,11 +21,6 @@ class ProfilePage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-
-    // ===================================
-    // 5 VARIAN WARNA BIRU
-    // ===================================
-
     const Color blue1 = Color(0xFFE3F2FD);
     const Color blue2 = Color(0xFFBBDEFB);
     const Color blue3 = Color(0xFF90CAF9);
@@ -57,11 +52,6 @@ class ProfilePage extends StatelessWidget {
 
           child: Column(
             children: [
-
-              // ===================================
-              // PROFILE SECTION
-              // ===================================
-
               Container(
                 padding: const EdgeInsets.all(15),
 
@@ -86,12 +76,6 @@ class ProfilePage extends StatelessWidget {
 
                 child: Row(
                   children: [
-
-                    // ===================================
-                    // PROFILE IMAGE
-                    // GANTIKAN GAMBAR DI SINI
-                    // ===================================
-
                     Container(
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(15),
@@ -124,11 +108,6 @@ class ProfilePage extends StatelessWidget {
 
                         children: [
 
-                          // ===================================
-                          // NAME
-                          // ISI NAMA DI SINI
-                          // ===================================
-
                           const Text(
                             'IRFAN IDELT',
 
@@ -140,12 +119,6 @@ class ProfilePage extends StatelessWidget {
                           ),
 
                           const SizedBox(height: 12),
-
-                          // ===================================
-                          // DATE OF BIRTH
-                          // ISI TARIKH LAHIR DI SINI
-                          // ===================================
-
                           Row(
                             children: [
 
@@ -172,12 +145,6 @@ class ProfilePage extends StatelessWidget {
                           ),
 
                           const SizedBox(height: 10),
-
-                          // ===================================
-                          // STATE / LOCATION
-                          // ISI NEGERI DI SINI
-                          // ===================================
-
                           Row(
                             children: [
 
@@ -210,11 +177,6 @@ class ProfilePage extends StatelessWidget {
               ),
 
               const SizedBox(height: 25),
-
-              // ===================================
-              // CONTACT INFO TITLE
-              // ===================================
-
               Container(
                 width: double.infinity,
                 padding: const EdgeInsets.symmetric(
@@ -241,11 +203,6 @@ class ProfilePage extends StatelessWidget {
               ),
 
               const SizedBox(height: 18),
-
-              // ===================================
-              // CONTACT GRID
-              // ===================================
-
               GridView.count(
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
@@ -254,8 +211,6 @@ class ProfilePage extends StatelessWidget {
 
                 crossAxisSpacing: 12,
                 mainAxisSpacing: 12,
-
-                // KOTAK LEBIH KECIL & RASIONAL
                 childAspectRatio: 3.2,
 
                 children: [
@@ -291,11 +246,6 @@ class ProfilePage extends StatelessWidget {
               ),
 
               const SizedBox(height: 25),
-
-              // ===================================
-              // QUOTE SECTION
-              // ===================================
-
               Container(
                 width: double.infinity,
                 padding: const EdgeInsets.all(22),
@@ -328,12 +278,6 @@ class ProfilePage extends StatelessWidget {
                     ),
 
                     const SizedBox(height: 10),
-
-                    // ===================================
-                    // QUOTE / BIO
-                    // ISI QUOTE DI SINI
-                    // ===================================
-
                     const Text(
                       '"Kita punya harapan, tapi dunia kenyataan."',
 
@@ -355,10 +299,6 @@ class ProfilePage extends StatelessWidget {
       ),
     );
   }
-
-  // ===================================
-  // CONTACT CARD WIDGET
-  // ===================================
 
   Widget buildContactCard({
     required IconData icon,
@@ -390,10 +330,6 @@ class ProfilePage extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
 
-          // ===================================
-          // ICON
-          // ===================================
-
           Icon(
             icon,
             color: Colors.black,
@@ -401,11 +337,6 @@ class ProfilePage extends StatelessWidget {
           ),
 
           const SizedBox(width: 10),
-
-          // ===================================
-          // CONTACT TEXT
-          // ===================================
-
           Expanded(
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
@@ -426,7 +357,6 @@ class ProfilePage extends StatelessWidget {
 
                 const SizedBox(height: 2),
 
-                // SUBTITLE
                 Text(
                   subtitle,
 
