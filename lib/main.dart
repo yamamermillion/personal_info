@@ -190,7 +190,7 @@ class ProfilePage extends StatelessWidget {
 
                 child: const Center(
                   child: Text(
-                    'CONTACT INFO',
+                    'CONTACT lol INFO',
 
                     style: TextStyle(
                       color: Colors.black,
